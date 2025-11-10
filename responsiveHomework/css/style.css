@@ -1,0 +1,44 @@
+/* 🌈 Mobile view (default) */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Mobile view - mặc định */
+main {
+  display: flex;
+  flex-direction: column; /* 1 cột mặc định */
+  align-items: center;
+}
+
+main div {
+  width: 90%;
+  margin: 10px;
+}
+
+/* Tablet view >=772px */
+@media (min-width: 772px) {
+  main {
+    flex-direction: row; /* chuyển thành hàng ngang */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  main div {
+    width: 45%;  /* 2 cột */
+    margin: 10px;
+  }
+
+  main div img {
+    max-height: 30vh;
+    width: auto;
+  }
+}
+
+/* Large screen >=998px */
+@media (min-width: 998px) {
+  main div {
+    width: 30%;  /* 3 cột */
+  }
+}
